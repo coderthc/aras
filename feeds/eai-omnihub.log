@@ -2,3 +2,4 @@
 2026-12-03 16:27:57 | ACCESS_TEST | eai-omnihub | GitHub write test by test:testGithubAccess
 2026-12-03 16:36:40 | ACCESS_TEST | eai-omnihub | GitHub write test by test:testGithubAccess
 2026-12-03 16:36:48 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 16:38:59 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
