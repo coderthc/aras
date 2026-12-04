@@ -1,0 +1,476 @@
+2026-12-03 16:16:39 | LOG_ROTATED | eai-omnihub | previous log archived as eai-omnihub.log.20261203-161639
+2026-12-03 16:27:57 | ACCESS_TEST | eai-omnihub | GitHub write test by test:testGithubAccess
+2026-12-03 16:36:40 | ACCESS_TEST | eai-omnihub | GitHub write test by test:testGithubAccess
+2026-12-03 16:36:48 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 16:38:59 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 16:39:52 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 16:42:02 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 16:42:55 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 16:44:04 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 16:44:57 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 16:48:08 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 16:50:02 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 16:54:14 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 16:55:07 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 16:57:17 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 16:59:11 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 17:05:25 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 17:06:18 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 17:12:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 17:14:26 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 17:16:36 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 17:17:29 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 17:20:40 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 17:21:33 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 17:22:42 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 17:23:35 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 17:35:45 | ADDED | eai.omnihub.3stripes.net | 88.221.92.55
+2026-12-03 17:35:45 | ADDED | eai.omnihub.3stripes.net | 88.221.92.47
+2026-12-03 17:35:45 | ADDED | eai.omnihub.3stripes.net | 88.221.92.28
+2026-12-03 17:37:57 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 17:38:50 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 17:41:00 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 17:42:54 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 17:53:12 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 17:55:06 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 17:57:16 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 17:58:09 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:02:21 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:03:14 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:06:29 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:07:18 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:09:28 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:10:21 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:16:25 | ADDED | eai.omnihub.3stripes.net | 95.101.23.66
+2026-12-03 18:16:25 | ADDED | eai.omnihub.3stripes.net | 95.101.23.73
+2026-12-03 18:16:35 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:17:29 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:19:38 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:21:32 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:24:43 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:25:36 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:26:45 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:27:38 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:28:47 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:31:42 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:39:58 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:40:51 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:42:00 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:43:54 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:46:04 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:46:57 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:48:06 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:50:00 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:53:11 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 18:54:04 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 18:55:03 | ADDED | eai.omnihub.3stripes.net | 23.50.131.146
+2026-12-03 18:55:03 | ADDED | eai.omnihub.3stripes.net | 23.50.131.135
+2026-12-03 18:57:15 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:00:08 | ADDED | eai.omnihub.3stripes.net | 23.50.131.132
+2026-12-03 19:00:11 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:01:19 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:02:12 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:06:24 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:07:17 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:18:36 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:19:29 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:24:42 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:26:36 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:29:47 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:32:45 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:36:54 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:37:47 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:39:57 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:45:55 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:47:04 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:47:57 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:50:07 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:51:00 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:54:11 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 19:58:07 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 19:59:16 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:00:09 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:01:18 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:02:11 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:08:25 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:09:18 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:13:30 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:14:23 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:15:05 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:17:26 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:20:37 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:22:31 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:28:45 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:32:41 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:33:53 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:34:43 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:38:55 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:39:48 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:48:11 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:48:57 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:51:07 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:53:01 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 20:56:02 | ADDED | eai.omnihub.3stripes.net | 23.50.131.143
+2026-12-03 20:56:02 | ADDED | eai.omnihub.3stripes.net | 23.50.131.144
+2026-12-03 20:57:13 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 20:59:07 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 21:01:17 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 21:02:10 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 21:09:15 | ADDED | eai.omnihub.3stripes.net | 95.100.110.24
+2026-12-03 21:09:15 | ADDED | eai.omnihub.3stripes.net | 95.100.110.15
+2026-12-03 21:09:25 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 21:10:20 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 21:13:29 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 21:14:20 | ADDED | eai.omnihub.3stripes.net | 95.100.110.28
+2026-12-03 21:16:26 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 21:25:41 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 21:26:34 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 21:27:43 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 21:28:41 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 21:31:47 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 21:32:40 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 21:47:02 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 21:47:55 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 21:53:08 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 21:54:01 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 21:55:10 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 21:57:04 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:01:16 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:02:07 | ADDED | eai.omnihub.3stripes.net | 2.19.197.97
+2026-12-03 22:02:07 | ADDED | eai.omnihub.3stripes.net | 2.19.197.131
+2026-12-03 22:03:11 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:07:12 | ADDED | eai.omnihub.3stripes.net | 104.83.4.49
+2026-12-03 22:07:22 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:08:17 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:11:26 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:12:19 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:14:29 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:15:22 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:18:33 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:20:27 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:24:46 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:25:32 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:30:45 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:31:38 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:37:52 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:38:45 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:39:54 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:40:50 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:41:56 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:42:51 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:46:00 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:48:56 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:50:04 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:50:57 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:53:07 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:55:01 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 22:56:10 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 22:57:03 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:03:17 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:04:10 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:05:09 | ADDED | eai.omnihub.3stripes.net | 95.101.23.48
+2026-12-03 23:07:21 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:08:14 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:09:23 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:10:17 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:11:26 | GITHUB_FAIL | eai.omnihub.3stripes.net | GitHub PUT feeds/eai-omnihub.log returned 500: 
+2026-12-03 23:15:21 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:16:30 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:17:23 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:18:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:20:26 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:22:36 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:23:29 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:27:41 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:28:35 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:29:47 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:30:36 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:31:45 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:33:39 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:34:48 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:35:41 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:41:55 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:42:48 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:44:58 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:47:54 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-03 23:56:09 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-03 23:59:04 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:02:15 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:06:11 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:07:10 | ADDED | eai.omnihub.3stripes.net | 88.221.92.176
+2026-12-04 00:07:10 | ADDED | eai.omnihub.3stripes.net | 88.221.92.154
+2026-12-04 00:07:20 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:08:14 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:12:25 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:13:18 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:16:29 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:17:22 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:18:35 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:19:24 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:20:33 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:21:26 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:26:39 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:27:32 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:28:41 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:29:34 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:31:48 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:32:37 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:35:48 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:36:41 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:41:54 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:42:50 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:46:59 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:47:52 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:49:01 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:50:56 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:54:06 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:54:59 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 00:58:10 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 00:59:03 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:00:12 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:01:05 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:05:17 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:06:10 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:10:22 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:11:15 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:12:24 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:13:17 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:17:29 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:18:22 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:19:31 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:20:24 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:21:34 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:22:26 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:37:49 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:39:43 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:40:42 | ADDED | eai.omnihub.3stripes.net | 88.221.92.164
+2026-12-04 01:40:42 | ADDED | eai.omnihub.3stripes.net | 88.221.92.150
+2026-12-04 01:40:52 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:42:48 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:45:57 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:48:53 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:50:01 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:50:54 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 01:52:03 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 01:52:56 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:00:11 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:01:04 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:03:14 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:05:08 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:10:21 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:11:14 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:17:28 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:19:22 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:21:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:22:25 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:23:34 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:25:28 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:28:39 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:29:32 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:30:41 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:32:35 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:34:45 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:35:38 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:39:50 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:40:43 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:45:56 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:47:52 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:48:59 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:49:53 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:53:03 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:53:56 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 02:58:08 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 02:59:01 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 03:00:10 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 03:01:03 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 03:02:12 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 03:03:05 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 03:07:07 | ADDED | eai.omnihub.3stripes.net | 23.36.162.218
+2026-12-04 03:07:07 | ADDED | eai.omnihub.3stripes.net | 23.36.162.219
+2026-12-04 03:10:20 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 03:11:13 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 03:13:23 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 03:16:18 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 03:18:28 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 03:19:21 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 03:22:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 03:26:28 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 03:29:29 | ADDED | eai.omnihub.3stripes.net | 23.36.162.208
+2026-12-04 03:29:29 | ADDED | eai.omnihub.3stripes.net | 23.36.162.214
+2026-12-04 03:35:45 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 03:36:38 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 03:38:38 | ADDED | eai.omnihub.3stripes.net | 23.36.162.206
+2026-12-04 03:41:41 | ADDED | eai.omnihub.3stripes.net | 23.36.162.215
+2026-12-04 03:41:51 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 03:42:46 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 03:43:53 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 03:44:46 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 03:56:05 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 03:59:00 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:01:00 | ADDED | eai.omnihub.3stripes.net | 2.22.89.171
+2026-12-04 04:01:00 | ADDED | eai.omnihub.3stripes.net | 2.22.89.156
+2026-12-04 04:03:12 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:04:05 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:06:15 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:09:10 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:13:22 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:15:16 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:17:26 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:18:19 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:19:28 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:20:21 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:22:31 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:23:24 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:27:36 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:28:29 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:30:39 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:31:32 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:33:42 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:35:36 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:36:45 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:37:38 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:41:50 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:44:45 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:48:57 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:51:53 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:53:01 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 04:53:54 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 04:59:07 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:00:01 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:08:16 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:09:09 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:11:19 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:12:12 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:15:23 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:16:16 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:22:30 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:23:23 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:25:33 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:26:26 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:32:40 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:34:34 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:37:45 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:38:38 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:42:50 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:43:43 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:47:55 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:48:48 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:49:57 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:51:51 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:53:00 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:53:53 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 05:55:02 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 05:55:55 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:04:11 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:05:04 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:06:13 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:07:06 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:13:20 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:14:14 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:16:23 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:17:16 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:23:30 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:25:24 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:31:38 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:32:31 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:33:40 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:34:33 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:36:43 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:38:37 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:42:49 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:44:43 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:45:52 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:46:45 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:47:54 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:49:48 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:50:57 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:52:51 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:57:03 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:57:56 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 06:59:05 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 06:59:58 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 07:04:10 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 07:05:03 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 07:10:16 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 07:11:09 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 07:14:20 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 07:15:13 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 07:18:14 | ADDED | eai.omnihub.3stripes.net | 184.86.103.201
+2026-12-04 07:21:27 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 07:23:21 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 07:26:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 07:27:25 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 07:29:35 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 07:30:28 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 07:32:38 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 07:33:31 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 07:39:45 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 07:40:38 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 07:55:00 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 07:55:53 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 07:58:03 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 07:58:56 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 08:04:09 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 08:05:02 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 08:12:17 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 08:13:10 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 08:14:19 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 08:15:12 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 08:19:24 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 08:20:17 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 08:23:28 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 08:24:21 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 08:31:36 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 08:32:29 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 08:35:40 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 08:36:33 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 08:46:51 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 08:47:44 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 08:48:53 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 08:50:47 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 08:51:56 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 08:54:51 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 09:05:09 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 09:06:02 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 09:08:12 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 09:10:06 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 09:16:47 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 09:21:34 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 09:31:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 09:36:19 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 11:05:22 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 11:06:54 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 11:09:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 11:10:14 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 11:12:02 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 11:12:44 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 11:31:12 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 11:32:44 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 11:43:42 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 11:44:24 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 11:49:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 11:50:15 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 12:29:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 12:30:14 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 12:33:42 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 12:35:14 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 12:56:12 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 12:57:44 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 12:59:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 13:00:14 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 13:06:12 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 13:08:59 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 13:10:22 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 13:11:04 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 13:13:42 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 13:14:24 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 13:47:52 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 13:48:34 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 13:52:02 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 13:53:34 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 13:56:12 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 13:56:29 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 14:02:02 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 14:03:09 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-04 14:04:32 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-04 14:04:49 | GITHUB_OK | eai.omnihub.3stripes.net
