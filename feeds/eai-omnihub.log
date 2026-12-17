@@ -1375,3 +1375,6 @@
 2026-12-17 16:45:09 | GITHUB_OK | eai.omnihub.3stripes.net
 2026-12-17 17:48:07 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
 2026-12-17 18:02:29 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-17 18:21:47 | ADDED | eai.omnihub.3stripes.net | 88.221.92.43
+2026-12-17 18:21:47 | ADDED | eai.omnihub.3stripes.net | 88.221.92.23
+2026-12-17 18:21:47 | ADDED | eai.omnihub.3stripes.net | 88.221.92.13
