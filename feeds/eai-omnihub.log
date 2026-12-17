@@ -1354,3 +1354,9 @@
 2026-12-16 14:34:27 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
 2026-12-16 14:39:09 | GITHUB_OK | eai.omnihub.3stripes.net
 2026-12-16 14:48:57 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+2026-12-16 14:53:39 | GITHUB_OK | eai.omnihub.3stripes.net
+2026-12-16 14:58:27 | GITHUB_FAIL | eai.omnihub.3stripes.net | HTTP transport failure: java.io.IOException: selector manager closed
+2026-12-16 15:56:27 | ADDED | eai.omnihub.3stripes.net | 184.86.103.152
+2026-12-16 15:56:27 | ADDED | eai.omnihub.3stripes.net | 184.86.103.145
+2026-12-17 07:09:57 | ADDED | eai.omnihub.3stripes.net | 2.20.142.186
+2026-12-17 07:09:57 | ADDED | eai.omnihub.3stripes.net | 92.122.215.93
